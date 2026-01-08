@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root>
+    <people>
+        <group>Zaunites</group>
+        <person>
+            <name>JINX</name>
+            <phone>Z-13-001</phone>
+            <email>jinx@example.com</email>
+            <url>https://arcane.fandom.com/wiki/Jinx</url>
+            <image>jinx.jpeg</image>
+            <quote>"Her laughter is louder than her bombs."</quote>
+            <bio>Jinx was torn between two identities: the strong, powerful, daughter Silco raised and the fearful, weak, little sister Vi protected. Now, accepting she’s the monster that Vi created, Jinx becomes a hollow shell—she is the cursed "Jinx" that ruins everything.</bio>
+        </person>
+        <person>
+            <name>VI</name>
+            <phone>Z-13-002</phone>
+            <email>vi@example.com</email>
+            <url>https://arcane.fandom.com/wiki/Vi</url>
+            <image>vi.jpeg</image>
+            <quote>"Punch first! Ask questions while punching." </quote>
+            <bio>Accepting Powder is gone, Vi comes to terms with what she must do—handle the monster she created: Jinx. Knowing how dangerous her sister is, Vi teams up with Caitlyn and gives in to her request to don the Enforcer badge.</bio>
+        </person>
+        <person>
+            <name>EKKO</name>
+            <phone>Z-13-003</phone>
+            <email>ekko@example.com</email>
+            <url>https://arcane.fandom.com/wiki/Ekko</url>
+            <image>ekko.jpeg</image>
+            <quote>"It's not how much time you have, it's how you use it."​</quote>
+            <bio>Ekko empowers the Firelights, a group of Zaunites who build a new home they all fight to protect. He found an unlikely friend in Heimerdinger, and together they strive to make Zaun better.</bio>
+        </person>
+    </people>
+    <people>
+        <group>Piltover</group>
+        <person>
+            <name>CAITLYN</name>
+            <phone>P-88-001</phone>
+            <email>caitlyn@example.com</email>
+            <url>https://arcane.fandom.com/wiki/Caitlyn</url>
+            <image>caitlyn.jpeg</image>
+            <quote>"Cool as frost, sharp as a bullet."​</quote>
+            <bio>Caitlyn is an Enforcer from Piltover. She once used her investigative prowess to expose the source of corruption in Zaun and Piltover, but after Jinx’s attack on the council, she’s abandoned hope for peace.</bio>
+        </person>
+        <person>
+            <name>HEIMERDINGER</name>
+            <phone>P-88-002</phone>
+            <email>heimerdinger@example.com</email>
+            <url>https://arcane.fandom.com/wiki/Heimerdinger</url>
+            <image>heimerdinger.jpeg</image>
+            <quote>"I prefer a battle of wits, but you're unarmed!"​</quote>
+            <bio>Heimerdinger warned the Piltover Council about the dangers of using magic without tangible solutions for safeguarding its use. Learning from his mistakes with Jayce, Heimerdinger inspires Ekko to keep looking for a solution and works with him to solve the problem, instead of just offering advice.</bio>
+        </person>
+        <person>
+            <name>JAYCE</name>
+            <phone>P-88-003</phone>
+            <email>jayce@example.com</email>
+            <url>https://arcane.fandom.com/wiki/Jayce _Talis</url>
+            <image>jayce.jpeg</image>
+            <quote>"Where ideals meet innovation, he stands tall."​</quote>
+            <bio>After a series of events, Jayce questions his vision of using Hextech to better the lives of Piltovans. Meanwhile, together with Heimerdinger and Ekko, Jayce discovers that the use of Hextech has been poisoning the undercity. And as they investigate, they come across something more.</bio>
+        </person>
+        <person>
+            <name>SEVIKA</name>
+            <phone>P-88-004</phone>
+            <email>sevika @example.com</email>
+            <url>https://arcane.fandom.com/wiki/Sevika</url>
+            <image>sevika.jpeg</image>
+            <quote>"Steel in her arm, fire in her vengeance."​</quote>
+            <bio>Sevika has lived her entire life in the shadows of Piltover. As chem-barons wage war against each other for the Zaun throne left vacant by Silco’s death, Sevika never loses sight of what the true enemy is - Topside.</bio>
+        </person>
+        <person>
+            <name>VIKTOR</name>
+            <phone>P-88-005</phone>
+            <email>viktor@example.com</email>
+            <url>https://arcane.fandom.com/wiki/Viktor</url>
+            <image>viktor.jpeg</image>
+            <quote>Her laughter is louder than her bombs</quote>
+            <bio>viktor.jpeg</bio>
+            <quote>"He seeks humanity at the edge of evolution."​</quote>
+            <bio>Viktor pushes the limits of Hextech despite warnings of its dangers. Driven by guilt, Viktor sets out to fulfill his dream of giving Hextech to the people.</bio>
+        </person>
+</people>
+    <people>
+        <group>Noxus</group>
+        <person>
+            <name>AMBESSA</name>
+            <phone>N-66-001</phone>
+            <email>ambessa@example.com</email>
+            <url> https://arcane.fandom.com/wiki/ Ambessa_Medarda</url>
+            <image>ambessa.jpeg</image>
+            <quote>"Power burns in her eyes; conquest guides her blade." </quote>
+            <bio>Ambessa, a Noxian warrior and Mel’s mother, swears to protect her family’s name…even if it means going against her daughter’s wishes.</bio>
+        </person>
+        <person>
+            <name>MEL</name>
+            <phone>N-66-002</phone>
+            <email>mel@example.com</email>
+            <url>https://arcane.fandom.com/wiki/Mel _Medarda</url>
+            <image>mel.jpeg</image>
+            <quote>"She plays the game of empires with a velvet smile."</quote>
+            <bio>Mel’s prudent investment in Hextech has transformed Piltover into one of the greatest trading hubs in Runeterra, and her into one of the most influential people in the city. Reeling from Jinx’s attack, Mel takes a stand against her mother and Councilman Salo to protect Jayce's dream.</bio>
+        </person>
+    </people>
+</root>
